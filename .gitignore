@@ -29,9 +29,20 @@ pnpm-debug.log*
 .env
 .env.*
 !.env.example
+.envrc
+*.local
 
 # vercel
 .vercel
+
+# common credential/config leaks
+.npmrc
+.pnpmrc
+*.secret
+*.secrets
+*.credentials
+*.tfvars
+*.tfvars.json
 
 # coverage
 coverage/
